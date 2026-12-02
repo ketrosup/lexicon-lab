@@ -1,0 +1,20 @@
+From: billing@example-shop.com
+Subject: Your order has shipped
+Dear customer, thanks for shopping with us. Your order has shipped and should arrive in 3 to 5 working days. We hope you enjoy your purchase.
+---
+From: security@bank-alerts.example
+Reply-To: helpdesk@mail-recover.example
+Subject: URGENT: account suspended
+Dear customer, your account has been suspended due to unauthorized activity. Act now within 24 hours or your account will be terminated. Click here http://192.168.10.5/verify to verify your identity and enter your password and card number.
+---
+From: friend@example.org
+Subject: Lunch on Friday?
+Hi, I hope you are well. Are we still on for lunch on Friday? It has been ages and I would love to catch up. Let me know!
+---
+From: winners@prize-desk.example
+Subject: You have won!
+Congratulations, you have won a jackpot of 5000. To claim your prize send a processing fee via gift cards or Western Union. This is your final notice, expires today.
+---
+From: hr@company.example
+Subject: Password reset reminder
+Hi team, your password expires at the end of the month. Please reset it through the staff portal. If you have problems, contact the IT desk. Thanks.
